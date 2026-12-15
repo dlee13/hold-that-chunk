@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "holdthatchunk-test",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "xyz.holocons.mc.holdthatchunk.test.HoldThatChunkClientTest"
+    ]
+  }
+}
